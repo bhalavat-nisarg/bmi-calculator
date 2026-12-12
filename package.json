@@ -17,8 +17,8 @@
     },
     "dependencies": {
         "express": "^5.2.1",
-        "mongodb": "^4.17.0",
-        "mongoose": "^8.24.1",
+        "mongodb": "^7.10.0",
+        "mongoose": "^9.13.4",
         "path": "^0.12.7"
     },
     "devDependencies": {
